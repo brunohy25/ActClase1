@@ -1,0 +1,27 @@
+Apellid/o y nombre: Huichulef Yévenes, Bruno Nilo Emmanuel
+Comisi/n: 2.1
+Fecha 
+08/08/2026
+
+Versión de Node.js
+node -v
+v24.15.0
+
+Versión de npm
+npm -v
+11.12.1
+
+
+Para que sirve?
+
+src/App.jsx -> es el componente principal de la aplicación, donde se escribe el codigo y la estructura que se va a mostrar en el navegador
+
+src/main.jsx -> punto de entrada donde monta la app en react y lo monta en el HTML
+
+index.html -> Es la pagina principal donde react inyecta toda la aplicación
+
+src/App.css -> es donde van los estilos para darle formato a la App.jsx
+
+package.json -> tiene la configuracion del proyecto donde van las dependencias y scripts
+
+node_modules/ -> es la carpeta donde van las dependencias del proyecto necesarias para que funcione
